@@ -5,6 +5,7 @@ on:
     paths:
       - '.github/workflows/apk.yml'
       - '1-a.html'
+      - '1-ibz.js'
       - '1-icon.png'
 permissions:
   contents: write
@@ -23,7 +24,7 @@ jobs:
       - name: Make Capacitor project
         run: |
           mkdir app && cd app
-          mkdir www && cp ../1-a.html www/index.html
+          mkdir www && cp ../1-a.html www/index.html && cp ../1-ibz.js www/1-ibz.js
           npm init -y
           npm i @capacitor/core@6 @capacitor/cli@6 @capacitor/android@6
           npx cap init "أحكامي" com.mohammadtamer.quransunnah --web-dir www
