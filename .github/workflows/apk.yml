@@ -31,6 +31,8 @@ jobs:
           npx cap sync android
       - name: Set app icon
         run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq imagemagick
           cd app/android/app/src/main/res
           BG=$(convert ../../../../../../1-icon.png -format '%[hex:p{5,5}]' info:)
           echo "icon bg $BG"
