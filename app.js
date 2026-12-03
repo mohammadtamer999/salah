@@ -21,7 +21,7 @@ const cd = ms => { const s = Math.max(0, Math.floor(ms / 1000)); return `${two(M
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
 // ---------- audio / vibration / notifications ----------
-const audio = new Audio('adhan.mp3'); audio.preload = 'auto';
+const audio = new Audio('adhan-makkah.mp3'); audio.preload = 'auto';
 let audioReady = false, wake = null, swReg = null, msg = '';
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').then(r => { swReg = r; }).catch(() => {});
 
@@ -108,7 +108,7 @@ function times() {
   </section>
   <p class="sl-warn"><strong>مهم:</strong> التنبيه والأذان بيشتغلوا طول ما الصفحة مفتوحة. لو قفلت المتصفح أو الموبايل نام تمامًا، المتصفح ممكن يوقف الصفحة ومش هيجيلك تنبيه.</p>
   <a class="sl-link" href="#setup">تغيير المكان أو الأذونات</a>
-  <p class="sl-credit">الأذان: Andrewler، ويكيميديا كومنز، CC BY-SA 4.0. المواقيت بحساب الهيئة المصرية العامة للمساحة لمصر، وطرق معتمدة لباقي الدول. قد يختلف التوقيت دقيقة أو دقيقتين عن التقويم الرسمي.</p></main>`;
+  <p class="sl-credit">أذان الحرم المكي: تسجيل Seyfula Islam، ويكيميديا كومنز، CC BY 3.0 (creativecommons.org/licenses/by/3.0). المواقيت بحساب الهيئة المصرية العامة للمساحة لمصر، وطرق معتمدة لباقي الدول. قد يختلف التوقيت دقيقة أو دقيقتين عن التقويم الرسمي.</p></main>`;
   $('ld').onchange = e => { S.lead = Number(e.target.value); save(); };
   $('ad').onchange = e => { S.adhan = e.target.checked; save(); };
   $('vb').onchange = e => { S.vibrate = e.target.checked; save(); };
