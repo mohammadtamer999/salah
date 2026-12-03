@@ -30,7 +30,8 @@ jobs:
           npx cap sync android
           cd android
           chmod +x gradlew
-          ./gradlew assembleDebug --no-daemon
+          for i in 1 2 3 4 5; do ./gradlew assembleDebug --no-daemon && break; echo retry $i; sleep $((i*45)); done
+          test -f app/build/outputs/apk/debug/app-debug.apk
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
