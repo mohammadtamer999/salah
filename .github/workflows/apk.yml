@@ -5,7 +5,7 @@ on:
     paths:
       - '.github/workflows/apk.yml'
       - '1-a.html'
-      - 'icon.png'
+      - '1-icon.png'
 permissions:
   contents: write
 jobs:
@@ -32,15 +32,15 @@ jobs:
       - name: Set app icon
         run: |
           cd app/android/app/src/main/res
-          BG=$(convert ../../../../../../icon.png -format '%[hex:p{5,5}]' info:)
+          BG=$(convert ../../../../../../1-icon.png -format '%[hex:p{5,5}]' info:)
           echo "icon bg $BG"
           for d in mdpi:48:108 hdpi:72:162 xhdpi:96:216 xxhdpi:144:324 xxxhdpi:192:432; do
             IFS=: read n l f <<< "$d"
             mkdir -p mipmap-$n
-            convert ../../../../../../icon.png -resize ${l}x${l} mipmap-$n/ic_launcher.png
+            convert ../../../../../../1-icon.png -resize ${l}x${l} mipmap-$n/ic_launcher.png
             cp mipmap-$n/ic_launcher.png mipmap-$n/ic_launcher_round.png
             fg=$((f*66/100))
-            convert ../../../../../../icon.png -resize ${fg}x${fg} -background none -gravity center -extent ${f}x${f} mipmap-$n/ic_fg.png
+            convert ../../../../../../1-icon.png -resize ${fg}x${fg} -background none -gravity center -extent ${f}x${f} mipmap-$n/ic_fg.png
           done
           mkdir -p mipmap-anydpi-v26 values
           printf '<?xml version="1.0" encoding="utf-8"?>\n<resources><color name="ic_bg">#%s</color></resources>\n' "$BG" > values/ic_bg.xml
