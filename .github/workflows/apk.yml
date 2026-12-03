@@ -6,8 +6,8 @@ on:
       - '.github/workflows/apk.yml'
       - '1-a.html'
       - '1-ibz.js'
-      - '*-aud*.bin'
       - '1-icon.png'
+      - '1-aud*.bin'
 permissions:
   contents: write
 jobs:
@@ -25,7 +25,7 @@ jobs:
       - name: Make Capacitor project
         run: |
           mkdir app && cd app
-          mkdir www && cp ../1-a.html www/index.html && cp ../1-ibz.js www/1-ibz.js && cp ../*-aud*.bin www/
+          mkdir www && cp ../1-a.html www/index.html && cp ../1-ibz.js www/1-ibz.js && cp ../1-aud0.bin ../1-aud1.bin ../1-aud2.bin ../1-aud3.bin ../1-aud4.bin www/
           npm init -y
           npm i @capacitor/core@6 @capacitor/cli@6 @capacitor/android@6
           npx cap init "أحكامي" com.mohammadtamer.quransunnah --web-dir www
