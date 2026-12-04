@@ -8,6 +8,7 @@ on:
       - '1-ibz.js'
       - '1-icon.png'
       - '*-snd*.bin'
+      - '1-mustafa-greeting.mp4'
 permissions:
   contents: write
 jobs:
@@ -25,7 +26,7 @@ jobs:
       - name: Make Capacitor project
         run: |
           mkdir app && cd app
-          mkdir www && cp ../1-a.html www/index.html && cp ../1-ibz.js www/1-ibz.js && cp ../12-snd0.bin ../13-snd1.bin ../14-snd2.bin ../15-snd3.bin ../16-snd4.bin ../1-17-snd5.bin ../2-18-snd6.bin www/
+          mkdir www && cp ../1-a.html www/index.html && cp ../1-ibz.js www/1-ibz.js && cp ../12-snd0.bin ../13-snd1.bin ../14-snd2.bin ../15-snd3.bin ../16-snd4.bin ../1-17-snd5.bin ../2-18-snd6.bin ../1-mustafa-greeting.mp4 www/
           npm init -y
           npm i @capacitor/core@6 @capacitor/cli@6 @capacitor/android@6
           npx cap init "أحكامي" com.mohammadtamer.quransunnah --web-dir www
