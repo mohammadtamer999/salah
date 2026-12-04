@@ -31,21 +31,25 @@ input{width:100%;padding:12px;border-radius:14px;border:0;font-size:17px;font-fa
 #about h2{color:#f2c94c;font-size:20px;margin:0 0 14px}
 #about .li{margin:10px 0;font-size:17px;line-height:1.7}
 #about small{display:block;margin-top:16px;color:#cfe;opacity:.85;line-height:1.8}
-</style><style>#s1{min-height:100vh;padding:8px 16px 26px;justify-content:center}
-#s1 .rem{margin:0 0 10px;font-size:16px;padding:8px 10px;line-height:1.6;min-height:70px;display:flex;flex-direction:column;justify-content:center}
+</style><style>#s1{min-height:100vh;padding:8px 16px 20px;justify-content:center}
+#s1 .rem{margin:10px 0 0;font-size:16px;padding:8px 10px;line-height:1.6;min-height:68px;display:flex;flex-direction:column;justify-content:center}
 #s1 .big{font-size:23px;margin:8px 0 2px}
 #s1 h1{font-size:20px;margin:2px 0}
 #s1 .sm{font-size:13px;line-height:1.55}
 #s1 .push{margin-top:0;padding-top:12px}
 #s1 .btn{padding:12px 44px;font-size:20px}
+#s1 .mem{margin:0 0 10px;text-align:center}
+#s1 .mem img{height:clamp(56px,14vh,165px);width:auto;aspect-ratio:1/1;border-radius:14px;box-shadow:0 6px 18px #0005;display:block;margin:0 auto}
+#s1 .memcap{font-size:12px;line-height:1.45;margin-top:5px;color:#fffdf6}
 </style><style>#hukm{background:#000;border-radius:10px;padding:8px 12px;margin:8px auto;max-width:100%;text-align:center;line-height:1.9;font-size:15px;color:#fff}#hukm b{color:#2f8cff;font-size:17px}#hukm div+div{border-top:1px solid #333;margin-top:4px;padding-top:4px}</style><script data-goatcounter="https://ahkami.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></head><body><div id="bg"></div>
 
 <section class="screen on" id="s1">
+<div class="mem"><picture><source srcset="1-memorial.webp" type="image/webp"><img src="1-memorial.jpg" alt="صورة لشخصين نرجو الدعاء لهما بالمغفرة والرحمة" width="900" height="900"></picture><div class="memcap">نرجو الدعاء لهم بالمغفرة والرحمة وأن يدخلهم الله الجنة.</div></div>
+<div id="gv" style="position:relative;height:clamp(76px,20vh,240px);width:auto;aspect-ratio:9/16;border-radius:22px;overflow:hidden;box-shadow:0 8px 28px #0006;margin:0 0 10px;background:#0a5a47"><video id="gvid" src="1-ahkami-intro.mp4" playsinline preload="auto" style="width:100%;height:100%;object-fit:cover;display:block"></video><button id="gplay" aria-label="تشغيل" style="display:none;position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;border:0;background:#ffe9a8;color:#10392d;font-size:26px;cursor:pointer">▶</button></div>
+<div class="push"><button class="btn" onclick="go(3)">ابدأ</button></div>
 <div class="rem" id="rem1"></div>
-<div id="gv" style="position:relative;height:clamp(96px,36vh,420px);width:auto;aspect-ratio:9/16;border-radius:22px;overflow:hidden;box-shadow:0 8px 28px #0006;margin:0 0 14px;background:#0a5a47"><video id="gvid" src="1-ahkami-intro.mp4" playsinline preload="auto" style="width:100%;height:100%;object-fit:cover;display:block"></video><button id="gplay" aria-label="تشغيل" style="display:none;position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;border:0;background:#ffe9a8;color:#10392d;font-size:26px;cursor:pointer">▶</button></div>
 <div class="big gold">بسم الله الرحمن الرحيم</div><h1>القرآن والسنة</h1><div class="sm">اسأل واحصل على الحكم ودليله من القرآن والسنة بنصه ومصدره، مع روابط لفتاوى العلماء من مصادرها.</div>
-<div class="push"><button class="btn" onclick="go(3)">ابدأ</button>
-</div></section>
+</section>
 <script>(function(){var v=document.getElementById('gvid'),b=document.getElementById('gplay');if(!v)return;
 function tryPlay(){var p=v.play();if(p&&p.catch)p.catch(function(){b.style.display='block'})}
 b.onclick=function(){b.style.display='none';v.currentTime=0;v.play()};
@@ -77,7 +81,7 @@ This is a private test. Texts are shown unchanged and are not explanations or fa
 <h2>عن صاحب التطبيق</h2>
 <div class="li">الاسم: محمد تامر</div>
 <div class="li">المكان: مصر، محافظة البحيرة</div>
-<div class="li">يدرس بجامعة الأزهر</div>
+<div class="li">يدرس في الأزهر</div>
 <div class="li">مسلم سلفي سني</div>
 <small>صاحب التطبيق ومراجع الأحكام المعروضة فيه. لعرض هذه الصفحة اسحب من حافة الشاشة اليمنى.</small>
 <div style="text-align:center;margin-top:18px"><button class="btn sec" onclick="aboutClose()">إغلاق</button></div>
@@ -90,7 +94,11 @@ const SN=["الفاتحة", "البقرة", "آل عمران", "النساء", "
 const $=id=>document.getElementById(id);
 let V='m',C='s',T='q',voices=[],Q=[],NW=[],cache={};
 const BOOKS={b:{file:'ara-bukhari',name:'صحيح البخاري'},m:{file:'ara-muslim',name:'صحيح مسلم'},n:{file:'ara-nawawi',name:'الأربعون النووية'}};
-const REM=[["وَاصْبِرْ وَمَا صَبْرُكَ إِلَّا بِاللَّهِ", "سورة النحل، الآية 127"], ["أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ", "سورة الرعد، الآية 28"], ["إِنَّ مَعَ الْعُسْرِ يُسْرًا", "سورة الشرح، الآية 6"], ["فَاذْكُرُونِي أَذْكُرْكُمْ", "سورة البقرة، الآية 152"], ["إِنَّ اللَّهَ مَعَ الصَّابِرِينَ", "سورة البقرة، الآية 153"]];let ri=Math.floor(Math.random()*REM.length);function showRem(){const r=REM[ri%REM.length];ri++;['rem1','rem3'].forEach(k=>{const e=document.getElementById(k);if(e)e.innerHTML='﴿ '+r[0]+' ﴾<small>القرآن الكريم، '+r[1]+'</small>'})}showRem();setInterval(showRem,9000);
+const REM=[["وَاصْبِرْ وَمَا صَبْرُكَ إِلَّا بِاللَّهِ", "سورة النحل، الآية 127"], ["أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ", "سورة الرعد، الآية 28"], ["إِنَّ مَعَ الْعُسْرِ يُسْرًا", "سورة الشرح، الآية 6"], ["فَاذْكُرُونِي أَذْكُرْكُمْ", "سورة البقرة، الآية 152"], ["إِنَّ اللَّهَ مَعَ الصَّابِرِينَ", "سورة البقرة، الآية 153"]];let ri=Math.floor(Math.random()*REM.length);
+const WELCOME=["إِنَّ اللَّهَ مَعَ الصَّابِرِينَ","سورة البقرة، الآية 153"];
+function setVerse(id,r){const e=document.getElementById(id);if(e)e.innerHTML='﴿ '+r[0]+' ﴾<small>القرآن الكريم، '+r[1]+'</small>'}
+function showRem(){const r=REM[ri%REM.length];ri++;setVerse('rem3',r)}
+setVerse('rem1',WELCOME);showRem();setInterval(showRem,9000);
 function norm(s){return s.replace(/[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g,'').replace(/[إأآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/\s+/g,' ').trim()}
 function go(n){if(n!=1){var gv=document.getElementById('gvid');if(gv)gv.pause()}document.querySelectorAll('.screen').forEach(e=>e.classList.remove('on'));$('s'+n).classList.add('on');window.scrollTo(0,0)}
 function setT(x){T=x;['q','n','b','m'].forEach(k=>$('t'+k).classList.toggle('on',k==x));$('out').innerHTML=''}

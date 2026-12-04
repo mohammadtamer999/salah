@@ -10,6 +10,7 @@ on:
       - '*-snd*.bin'
       - '1-mustafa-greeting.mp4'
       - '1-ahkami-intro.mp4'
+      - '1-memorial.*'
 permissions:
   contents: write
 env:
@@ -29,7 +30,7 @@ jobs:
       - name: Make Capacitor project
         run: |
           mkdir app && cd app
-          mkdir www && cp ../1-a.html www/index.html && cp ../1-ibz.js www/1-ibz.js && cp ../3-snd0.bin ../4-snd1.bin ../5-snd2.bin ../6-snd3.bin ../7-snd4.bin ../8-snd5.bin ../9-snd6.bin ../10-snd7.bin ../11-snd8.bin ../12-snd9.bin ../13-snd10.bin ../14-snd11.bin ../15-snd12.bin ../16-snd13.bin ../1-ahkami-intro.mp4 www/
+          mkdir www && cp ../1-a.html www/index.html && cp ../1-ibz.js www/1-ibz.js && cp ../3-snd0.bin ../4-snd1.bin ../5-snd2.bin ../6-snd3.bin ../7-snd4.bin ../8-snd5.bin ../9-snd6.bin ../10-snd7.bin ../11-snd8.bin ../12-snd9.bin ../13-snd10.bin ../14-snd11.bin ../15-snd12.bin ../16-snd13.bin ../1-ahkami-intro.mp4 ../1-memorial.webp ../1-memorial.jpg www/
           npm init -y
           npm i @capacitor/core@6 @capacitor/cli@6 @capacitor/android@6
           npx cap init "أحكامي" com.mohammadtamer.quransunnah --web-dir www
