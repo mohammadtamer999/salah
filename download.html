@@ -7,7 +7,8 @@
 <style>
 *{box-sizing:border-box}
 body{margin:0;font-family:'Noto Kufi Arabic','Noto Sans Arabic',Tahoma,sans-serif;background:linear-gradient(#128a6d,#0a5a47);color:#fff;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:28px 16px 40px}
-.icon{width:110px;height:110px;border-radius:26px;box-shadow:0 8px 30px #0005;margin:14px 0 18px}
+.ver{font-size:15px;font-weight:700;color:#f3d98b;opacity:.95;margin-top:6px;direction:ltr}
+.icon{width:110px;height:110px;border-radius:26px;box-shadow:0 8px 30px #0005;margin:8px 0 18px}
 h1{font-size:24px;margin:0 0 6px;text-align:center;line-height:1.7}
 .sub{font-size:15px;opacity:.9;margin-bottom:26px;text-align:center}
 a.dl{background:linear-gradient(#3b9bf5,#1668d6);color:#fff;text-decoration:none;font-size:24px;font-weight:700;padding:18px 70px;border-radius:60px;box-shadow:0 8px 24px #0004, inset 0 2px 0 #ffffff55;border:2px solid #ffffff66;display:inline-block}
@@ -22,10 +23,11 @@ a.dl:active{transform:scale(.97)}
 </style>
 </head>
 <body>
+<div class="ver" id="ver">v24</div>
 <img class="icon" src="1-icon.png" alt="أيقونة تطبيق أحكامي">
 <h1>تحميل برنامج أحكامي، اضغط هنا</h1>
 <div class="sub">تطبيق الأحكام الشرعية بالدليل من القرآن والسنة</div>
-<a class="dl" href="https://github.com/mohammadtamer999/salah/releases/download/v22/ahkami.apk">تحميل</a>
+<a class="dl" href="https://github.com/mohammadtamer999/salah/releases/download/v24/ahkami.apk">تحميل</a>
 <div class="note">نسخة أندرويد (APK) — مجانية تمامًا</div>
 <div class="card">
 <h2>عن التطبيق</h2>
@@ -39,5 +41,6 @@ a.dl:active{transform:scale(.97)}
 <b>عن صاحب التطبيق</b>
 محمد تامر — مصر، محافظة البحيرة — يدرس بجامعة الأزهر — مسلم سلفي سني
 </div>
+<script>/* version is the text of #ver; the download link follows it */var v=document.getElementById('ver').textContent.trim();document.querySelector('a.dl').href='https://github.com/mohammadtamer999/salah/releases/download/'+v+'/ahkami.apk'</script>
 </body>
 </html>
