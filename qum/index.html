@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قم للصلاة — منبه الفجر</title>
+<meta name="description" content="منبه الفجر: أذان الحرم المكي واهتزاز، وشاشة تقفل لحد ما تقوم.">
+<meta property="og:title" content="قم للصلاة — منبه الفجر">
+<meta property="og:description" content="أذان الحرم المكي واهتزاز، وشاشة تقفل لحد ما تقوم.">
+<meta property="og:image" content="icon.png">
+<link rel="icon" href="icon.png">
+<style>
+  :root{
+    --night:#070B16; --card:#0E1528; --line:#1B2440;
+    --text:#F3F0E8; --muted:#98A1B8;
+    --gold:#F2A03C; --gold-d:#C96A1C;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--night); color:var(--text);
+    font-family:"Noto Naskh Arabic","Noto Sans Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;
+    -webkit-font-smoothing:antialiased; min-height:100vh;
+    display:flex; flex-direction:column;
+  }
+  .sky{
+    height:180px; margin-top:-1px;
+    background:
+      linear-gradient(180deg,rgba(7,11,22,0) 58%,#070B16 100%),
+      linear-gradient(180deg,#0A1024 0%,#1A2450 55%,#5E2A12 82%,#C96A1C 100%);
+    opacity:.62;
+  }
+  .wrap{width:100%; max-width:980px; margin:0 auto; padding:0 22px 34px; flex:1}
+  header{text-align:center; margin-top:-96px}
+  header img{width:88px; height:88px; border-radius:22px; box-shadow:0 12px 30px rgba(0,0,0,.55)}
+  h1{font-size:32px; margin:16px 0 6px; letter-spacing:0}
+  .sub{margin:0; color:var(--muted); font-size:16px}
+
+  .actions{display:grid; grid-template-columns:1fr; gap:16px; margin-top:34px}
+  @media(min-width:760px){ .actions{grid-template-columns:0.85fr 1.15fr; gap:20px} }
+
+  .dl{
+    display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px;
+    text-decoration:none; color:#0E1424; border-radius:18px; padding:26px 18px; min-height:150px;
+    background:linear-gradient(160deg,var(--gold) 0%,var(--gold-d) 100%);
+    box-shadow:0 10px 26px rgba(201,106,28,.28);
+  }
+  .dl-t{font-size:27px; font-weight:700}
+  .dl-s{font-size:14px; opacity:.8}
+
+  .video{
+    position:relative; border-radius:18px; overflow:hidden; background:var(--card);
+    border:1px solid var(--line); min-height:150px; aspect-ratio:16/9;
+    display:flex; align-items:center; justify-content:center; text-align:center;
+  }
+  .video video{width:100%; height:100%; object-fit:cover; display:block}
+  .ph{display:flex; flex-direction:column; align-items:center; gap:10px; color:var(--muted); padding:14px}
+  .play{width:46px; height:46px; border-radius:50%; border:1px solid #2A3556; display:flex; align-items:center; justify-content:center}
+  .play:after{content:""; display:block; margin-right:3px;
+    border-right:0; border-left:12px solid #55628A; border-top:7px solid transparent; border-bottom:7px solid transparent}
+  .ph b{color:#C6CEE0; font-weight:600; font-size:15px}
+  .ph span{font-size:13px}
+
+  .note{margin:22px 4px 0; color:var(--muted); font-size:14px; line-height:1.9}
+  .note b{color:#D8D1C3; font-weight:600}
+
+  footer{margin-top:44px; padding-top:18px; border-top:1px solid var(--line);
+    text-align:center; color:#6C7590; font-size:13px; letter-spacing:.04em;
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+</style>
+</head>
+<body>
+  <div class="sky"></div>
+  <div class="wrap">
+    <header>
+      <img src="icon.png" alt="قم للصلاة">
+      <h1>قم للصلاة</h1>
+      <p class="sub">منبه الفجر · أذان الحرم المكي · اهتزاز</p>
+    </header>
+
+    <section class="actions">
+      <a class="dl" href="https://github.com/mohammadtamer999/salah/releases/download/qum-v4/qum-lilsalah-v4.apk">
+        <span class="dl-t">تحميل</span>
+        <span class="dl-s">أندرويد ٧ وأحدث · مجاني</span>
+      </a>
+
+      <div class="video">
+        <video controls playsinline preload="metadata" poster="icon.png" src="qum-tutorial.mp4"></video>
+      </div>
+    </section>
+
+    <p class="note">
+      <b>بعد التحميل:</b> افتح الملف من كروم، واسمح للموقع بالتثبيت، وبعدها ثبّت التطبيق.
+      ولما تفتحه أول مرة، ادّي التطبيق الصلاحيات اللي هيطلبها: الإشعارات، والمنبهات الدقيقة، والشاشة الكاملة، والظهور فوق التطبيقات، والبطارية.
+    </p>
+
+    <footer>Mohammed Tamer</footer>
+  </div>
+</body>
+</html>
