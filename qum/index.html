@@ -53,7 +53,7 @@
     border:1px solid var(--line); min-height:150px; aspect-ratio:16/9;
     display:flex; align-items:center; justify-content:center; text-align:center;
   }
-  .video video{width:100%; height:100%; object-fit:cover; display:block}
+  .video video{width:100%; height:100%; object-fit:contain; display:block; background:#0A0F1E}
   .ph{display:flex; flex-direction:column; align-items:center; gap:10px; color:var(--muted); padding:14px}
   .play{width:46px; height:46px; border-radius:50%; border:1px solid #2A3556; display:flex; align-items:center; justify-content:center}
   .play:after{content:""; display:block; margin-right:3px;
@@ -84,11 +84,11 @@
         <span class="dl-s">أندرويد ٧ وأحدث · مجاني</span>
       </a>
 
-      <p style="font-size:.9em; margin:0 0 .6rem">الفيديو يشرح التحديث القادم. زر التحميل للنسخة الحالية.</p>
       <div class="video">
         <video controls playsinline preload="metadata" poster="icon.png" src="1-qum-tutorial-update.mp4"></video>
       </div>
     </section>
+    <p class="note" style="margin-top:12px">الفيديو يشرح التحديث القادم. زر التحميل للنسخة الحالية.</p>
 
     <p class="note">
       <b>بعد التحميل:</b> افتح الملف من كروم، واسمح للموقع بالتثبيت، وبعدها ثبّت التطبيق.
